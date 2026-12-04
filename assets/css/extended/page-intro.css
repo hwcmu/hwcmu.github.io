@@ -735,6 +735,63 @@ button.topic-tag {
   background: repeating-radial-gradient(ellipse at 100% 100%, transparent 0 12px, var(--skin-line) 13px 14px, transparent 15px 24px);
 }
 
+.post-content .persona-entry[data-pattern="timed-tokens"]::before {
+  background:
+    radial-gradient(circle at 20% 70%, var(--skin-line) 0 4px, transparent 5px),
+    radial-gradient(circle at 52% 70%, var(--skin-line) 0 4px, transparent 5px),
+    radial-gradient(circle at 85% 70%, var(--skin-line) 0 4px, transparent 5px),
+    linear-gradient(0deg, transparent 29%, var(--skin-line) 29% 31%, transparent 31%);
+}
+
+.persona-audio {
+  margin: 0 0 2rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid rgba(24, 123, 118, 0.62);
+  border-radius: 6px;
+  background: var(--entry);
+}
+
+.persona-audio-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.persona-audio-heading h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.persona-audio-heading span,
+.persona-audio p,
+.persona-audio-direct {
+  font-size: 0.8rem;
+}
+
+.persona-audio-heading span,
+.persona-audio p {
+  color: var(--secondary);
+}
+
+.persona-audio audio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+.persona-audio p {
+  margin: 0.7rem 0 0.3rem;
+}
+
+.persona-audio-direct {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .post-content .persona-entry[data-pattern="robotics-path"]::before {
   background:
     radial-gradient(circle at 28% 68%, var(--skin-line) 0 3px, transparent 4px),
@@ -1530,4 +1587,23 @@ a.project-evidence-link:hover {
   .post-content .series-card {
     min-height: 0;
   }
+}
+
+.persona-audio-clarifications {
+  margin: 0.6rem 0;
+  font-size: 0.8rem;
+}
+
+.persona-audio-clarifications summary {
+  cursor: pointer;
+}
+
+.persona-audio-clarifications ul {
+  padding-left: 1.25rem;
+  margin: 0.5rem 0;
+  color: var(--secondary);
+}
+
+.persona-audio-clarifications li + li {
+  margin-top: 0.45rem;
 }

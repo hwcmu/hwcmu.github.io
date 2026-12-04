@@ -10,6 +10,9 @@ translationKey: "persona"
   <h3>Explore by Topics</h3>
   <div class="topic-tag-row" aria-label="Filter persona entries by topic">
     <button class="topic-tag topic-filter active" type="button" data-tag="all">All</button>
+    <button class="topic-tag topic-filter" type="button" data-tag="medical-ai">Medical AI</button>
+    <button class="topic-tag topic-filter" type="button" data-tag="disease-trajectories">Disease Trajectories</button>
+    <button class="topic-tag topic-filter" type="button" data-tag="reading-notes">Reading Notes</button>
     <button class="topic-tag topic-filter" type="button" data-tag="research-reflections">Research Reflections</button>
     <button class="topic-tag topic-filter" type="button" data-tag="environment">Environment</button>
     <button class="topic-tag topic-filter" type="button" data-tag="field-sensing">Field Sensing</button>
@@ -21,6 +24,17 @@ translationKey: "persona"
 </div>
 
 <div class="persona-list" id="persona-list">
+  <article class="persona-entry topic-entry" data-topic-entry data-date="2026-12-04" data-skin="systems" data-pattern="timed-tokens" data-series="delphi-2m" data-tags="medical-ai disease-trajectories reading-notes">
+    <p class="persona-entry-series">Research Reading · Delphi-2M</p>
+    <h3><a href="/persona/delphi-2m-timed-tokens/">When Medical History Becomes a Sequence of Timed Tokens</a></h3>
+    <p>Six questions about generated disease trajectories, continuous-time risk, and what medical records actually capture.</p>
+    <p class="persona-entry-resources">Bilingual essay &amp; audio · <a href="https://doi.org/10.1038/s41586-025-09529-3">Paper · Nature (2025)</a> · <a href="https://github.com/gerstung-lab/Delphi">Delphi code</a></p>
+    <div class="topic-tag-row persona-entry-tags">
+      <button class="topic-tag topic-filter" type="button" data-tag="medical-ai">Medical AI</button>
+      <button class="topic-tag topic-filter" type="button" data-tag="disease-trajectories">Disease Trajectories</button>
+      <button class="topic-tag topic-filter" type="button" data-tag="reading-notes">Reading Notes</button>
+    </div>
+  </article>
   <article class="persona-entry topic-entry" data-topic-entry data-date="2026-11-22" data-skin="systems" data-pattern="sensing-spectrum" data-series="field-sensing-and-calibration" data-tags="research-reflections environment field-sensing">
     <p class="persona-entry-series">Research Reflection · Field Sensing</p>
     <h3><a href="/persona/field-sensing-and-calibration/">Field Sensing: When a Reading Leaves the Lab</a></h3>

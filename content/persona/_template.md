@@ -15,6 +15,11 @@ translationLabel: "中文"
 translationCta: "Read in Chinese"
 series: ["Persona"]
 tags: ["Topic One", "Topic Two", "Topic Three"]
+# Optional companion audio, matched to this page’s language:
+# personaAudio:
+#   src: "/audio/persona/series/episode.en.m4a"
+#   duration: "15:00"
+#   note: "Optional editorial clarification for the recording."
 provenanceStatus: "blocked"
 provenanceSources: []
 build:

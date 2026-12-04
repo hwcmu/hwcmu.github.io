@@ -84,10 +84,11 @@ opacity: 0.55;
 
 ### Registered series-pattern styles
 
-As of 2026-12-04, Persona retains the Moonshot Academy reflection and two standalone bilingual research reflections about field robotics and field sensing. The desalination, heritage restoration, and plant delivery reflections were removed from Persona because they are outside the current focus; their formal paper entries remain in Papers. Their registered styles below are retained for reference, not active article entries. Each remaining reflection has its own card and reading page; the earlier inline block has been replaced. These are unnumbered reflections, not technical Project pages or a required reading sequence. Numbered reading sequences remain governed by `data/persona_series.yaml`. Other registered styles remain available for future use.
+As of 2026-12-04, Persona includes the bilingual Delphi-2M essay with companion audio, the Moonshot Academy reflection, and two standalone bilingual research reflections about field robotics and field sensing. The desalination, heritage restoration, and plant delivery reflections were removed from Persona because they are outside the current focus; their formal paper entries remain in Papers. Their registered styles below are retained for reference, not active article entries. Each remaining reflection has its own card and reading page; the earlier inline block has been replaced. These are unnumbered reflections, not technical Project pages or a required reading sequence. Numbered reading sequences remain governed by `data/persona_series.yaml`. Other registered styles remain available for future use.
 
 | `data-series` | Visible identity | Skin | Pattern |
 | --- | --- | --- | --- |
+| `delphi-2m` | Research Reading · Delphi-2M | `systems` | `timed-tokens` |
 | `palantir` | Palantir | `systems` | `systems-grid` |
 | `ai-education` | AI Education | `learning` | `learning-lines` |
 | `desalination-and-what-remains` | Research Reflection · Water & Separation | `environment` | `water-ripples` |
@@ -109,6 +110,14 @@ As of 2026-12-04, Persona retains the Moonshot Academy reflection and two standa
 - Water uses sage and ripples; robotics uses teal and a path; field sensing uses teal and a spectrum; heritage restoration uses olive and masonry; plant materials uses slate blue and branches. Preserve the shared lower-right texture limits.
 - Retain verified Paper/DOI and article-page links on cards and article resource sections. Include public code, project, or demo links when a corresponding resource is known; omit unavailable links and empty placeholders. Do not substitute a generic GitHub profile for a paper-specific code repository.
 - Reflection dates record publication of the essay, while resource labels retain the original paper year. Cross-link the existing Papers entry with `Reflection`.
+
+### Companion audio
+
+- Persona pages may set `personaAudio.src` to a deliberate public M4A/AAC asset and `personaAudio.duration` to its `mm:ss` length. Store public audio in `static/audio/persona/<series>/`; keep original recordings and production notes under ignored `local-assets/persona/<series>/`.
+- The shared `persona_audio.html` partial renders a native player after the title/header and before the article. Each language page uses its own audio source. Use controls with `preload="none"`, no autoplay, and a visible direct-file fallback link.
+- Use optional `personaAudio.note` for a visible, language-matched editorial clarification when a supplied recording needs context; optional `personaAudio.clarifications` adds an expandable list of specific corrections.
+- Label companion discussion separately from the article; do not call the article a transcript unless it is one. Preserve the shared language toggle and reading layout.
+- Check content, language pairing, decoding, deployed content type, playback and seeking before considering an audio release complete. Automated transcription used for checking stays local unless separately reviewed for publication.
 
 ### Reading pages
 
