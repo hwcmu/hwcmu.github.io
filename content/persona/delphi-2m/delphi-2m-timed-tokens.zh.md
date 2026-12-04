@@ -17,10 +17,6 @@ provenanceNote: "Checked against the paper, its loss-sign correction, and offici
 personaAudio:
   src: "/audio/persona/delphi-2m/delphi-2m.zh.m4a"
   duration: "15:33"
-  note: "音频中的“15%”等数字是示意，并非论文结果；“极其精准”等表述也超出了证据。Delphi 的输入主要是首次记录的诊断与部分背景变量，并非全部检验指标；存在观察偏差，不等于它只预测就医。模拟疾病轨迹，也不等于已经验证了床位或药品需求预测。"
-  clarifications:
-    - "静态照片的对比只适用于部分常见风险评分，并不代表所有既有医学模型都忽略时间与历史。诊断记录的空白也不能证明当时没有疾病。"
-    - "单条模拟轨迹不能当作命运，不等于个体风险估计没有意义。反复抽样只能减少模拟的随机波动，不能自动消除模型或数据的系统偏差。"
 build:
   list: never
   render: always

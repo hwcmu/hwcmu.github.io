@@ -19,7 +19,6 @@ tags: ["Topic One", "Topic Two", "Topic Three"]
 # personaAudio:
 #   src: "/audio/persona/series/episode.en.m4a"
 #   duration: "15:00"
-#   note: "Optional editorial clarification for the recording."
 provenanceStatus: "blocked"
 provenanceSources: []
 build:

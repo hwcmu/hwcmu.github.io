@@ -114,9 +114,8 @@ As of 2026-12-04, Persona includes the bilingual Delphi-2M essay with companion 
 ### Companion audio
 
 - Persona pages may set `personaAudio.src` to a deliberate public M4A/AAC asset and `personaAudio.duration` to its `mm:ss` length. Store public audio in `static/audio/persona/<series>/`; keep original recordings and production notes under ignored `local-assets/persona/<series>/`.
-- The shared `persona_audio.html` partial renders a native player after the title/header and before the article. Each language page uses its own audio source. Use controls with `preload="none"`, no autoplay, and a visible direct-file fallback link.
-- Use optional `personaAudio.note` for a visible, language-matched editorial clarification when a supplied recording needs context; optional `personaAudio.clarifications` adds an expandable list of specific corrections.
-- Label companion discussion separately from the article; do not call the article a transcript unless it is one. Preserve the shared language toggle and reading layout.
+- The shared `persona_audio.html` partial renders a native player after the title/header and before the article. Each language page uses its own audio source. Use controls with `preload="none"` and no autoplay. Keep a direct-file fallback inside the audio element for browsers without audio support.
+- Keep the player compact: heading, language/duration, and playback controls only. Do not add explanatory paragraphs, editorial notes, expandable clarifications, or a separate link below the controls. The article remains an independent essay; preserve the shared language toggle and reading layout.
 - Check content, language pairing, decoding, deployed content type, playback and seeking before considering an audio release complete. Automated transcription used for checking stays local unless separately reviewed for publication.
 
 ### Reading pages

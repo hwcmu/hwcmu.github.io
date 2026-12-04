@@ -5,20 +5,9 @@
       <h2 id="persona-audio-title">{{ if $isZh }}听这一期{{ else }}Listen to this episode{{ end }}</h2>
       <span>{{ if $isZh }}中文{{ else }}English{{ end }} · {{ .duration }}</span>
     </div>
-    <audio controls preload="none" aria-labelledby="persona-audio-title" aria-describedby="persona-audio-note">
+    <audio controls preload="none" aria-labelledby="persona-audio-title">
       <source src="{{ .src | relURL }}" type="audio/mp4">
-      {{ if $isZh }}你的浏览器不支持内嵌音频，请使用下方链接收听。{{ else }}Your browser does not support embedded audio. Use the link below to listen.{{ end }}
+      <a href="{{ .src | relURL }}">{{ if $isZh }}打开音频{{ else }}Open audio{{ end }}</a>
     </audio>
-    <p id="persona-audio-note">{{ if $isZh }}配套讨论音频。下方是独立文章，并非逐字稿。{{ else }}A companion discussion. The essay below is a separate text, not a transcript.{{ end }}</p>
-    {{- with .note }}
-    <p class="persona-audio-review"><strong>{{ if $isZh }}收听说明：{{ else }}Listening note: {{ end }}</strong>{{ . }}</p>
-    {{- end }}
-    {{- with .clarifications }}
-    <details class="persona-audio-clarifications">
-      <summary>{{ if $isZh }}音频中的概念说明{{ else }}Clarifications for the recording{{ end }}</summary>
-      <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-    </details>
-    {{- end }}
-    <a class="persona-audio-direct" href="{{ .src | relURL }}">{{ if $isZh }}单独打开音频{{ else }}Open audio file{{ end }}</a>
   </section>
 {{- end -}}

@@ -766,14 +766,8 @@ button.topic-tag {
   font-size: 1rem;
 }
 
-.persona-audio-heading span,
-.persona-audio p,
-.persona-audio-direct {
+.persona-audio-heading span {
   font-size: 0.8rem;
-}
-
-.persona-audio-heading span,
-.persona-audio p {
   color: var(--secondary);
 }
 
@@ -781,15 +775,6 @@ button.topic-tag {
   display: block;
   width: 100%;
   max-width: 100%;
-}
-
-.persona-audio p {
-  margin: 0.7rem 0 0.3rem;
-}
-
-.persona-audio-direct {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
 }
 
 .post-content .persona-entry[data-pattern="robotics-path"]::before {
@@ -1587,23 +1572,4 @@ a.project-evidence-link:hover {
   .post-content .series-card {
     min-height: 0;
   }
-}
-
-.persona-audio-clarifications {
-  margin: 0.6rem 0;
-  font-size: 0.8rem;
-}
-
-.persona-audio-clarifications summary {
-  cursor: pointer;
-}
-
-.persona-audio-clarifications ul {
-  padding-left: 1.25rem;
-  margin: 0.5rem 0;
-  color: var(--secondary);
-}
-
-.persona-audio-clarifications li + li {
-  margin-top: 0.45rem;
 }

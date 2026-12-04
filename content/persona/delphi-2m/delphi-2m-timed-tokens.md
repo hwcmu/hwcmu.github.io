@@ -17,12 +17,6 @@ provenanceNote: "Checked against the paper, its loss-sign correction, and offici
 personaAudio:
   src: "/audio/persona/delphi-2m/delphi-2m.en.m4a"
   duration: "22:34"
-  note: "The audio uses illustrative numbers and stronger language than the evidence supports. Delphi primarily uses first-recorded diagnoses and selected background variables, not every lab result. Observation bias does not mean it only predicts doctor visits. Simulated disease trajectories do not establish accurate forecasts of beds or medicines needed."
-  clarifications:
-    - "The static-snapshot comparison is a simplification, not a description of all earlier clinical models. A gap without recorded diagnoses does not prove biological stability or complete observation."
-    - "Around 07:30, hazard should be understood as an instantaneous event rate, not a probability. The bus example assumes exponential waiting; it is not a general claim about bus schedules. Around 11:01, the implementation description is inaccurate: the official generation loop passes the growing token-and-age sequence through the model again."
-    - "The examples of exact dates, hospital beds and screening savings are hypothetical, not validated outcomes. A random trajectory is not destiny, but that does not make individual risk estimation meaningless. The paper-cut example is also hypothetical: a generic hospital-visit token is not the input representation described by this paper."
-    - "The closing insurance and mandatory-care scenario is speculative, not a documented deployment or paper finding. Delphi already allows updates using no-event tokens; a smooth baseline-hazard extension is commentary. The official model release is for research, not clinical decision-making."
 build:
   list: never
   render: always
