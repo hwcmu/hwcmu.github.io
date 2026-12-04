@@ -1,7 +1,7 @@
 ---
-title: "Notes on Delphi-2M: When Medical History Becomes a Sequence of Timed Tokens"
-subtitle: "Six questions about generated disease trajectories, continuous-time risk, and the observation process behind medical records."
-description: "Six questions about generated disease trajectories, continuous-time risk, and the observation process behind medical records."
+title: "When AI Writes the Next Chapter of Our Medical History"
+subtitle: "From predicting disease to simulating a lifetime, how far can medical data take us?"
+description: "From predicting disease to simulating a lifetime, how far can medical data take us?"
 date: "2026-12-04"
 draft: false
 personaKicker: "Research Reading · Delphi-2M"

@@ -1,7 +1,7 @@
 ---
-title: "Delphi-2M 笔记：当疾病史变成一串带时间的 Token"
-subtitle: "六个问题，理解疾病轨迹生成、连续时间风险与病历中的观察偏差。"
-description: "六个问题，理解疾病轨迹生成、连续时间风险与病历中的观察偏差。"
+title: "当 AI 开始续写我们的病史"
+subtitle: "从预测疾病到生成一生，医疗数据能支持我们走多远？"
+description: "从预测疾病到生成一生，医疗数据能支持我们走多远？"
 date: "2026-12-04"
 draft: false
 personaKicker: "研究阅读 · Delphi-2M"

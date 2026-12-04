@@ -26,8 +26,8 @@ translationKey: "persona"
 <div class="persona-list" id="persona-list">
   <article class="persona-entry topic-entry" data-topic-entry data-date="2026-12-04" data-skin="systems" data-pattern="timed-tokens" data-series="delphi-2m" data-tags="medical-ai disease-trajectories reading-notes">
     <p class="persona-entry-series">Research Reading · Delphi-2M</p>
-    <h3><a href="/persona/delphi-2m-timed-tokens/">When Medical History Becomes a Sequence of Timed Tokens</a></h3>
-    <p>Six questions about generated disease trajectories, continuous-time risk, and what medical records actually capture.</p>
+    <h3><a href="/persona/delphi-2m-timed-tokens/">When AI Writes the Next Chapter of Our Medical History</a></h3>
+    <p>From predicting disease to simulating a lifetime, how far can medical data take us?</p>
     <p class="persona-entry-resources">Bilingual essay &amp; audio · <a href="https://doi.org/10.1038/s41586-025-09529-3">Paper · Nature (2025)</a> · <a href="https://github.com/gerstung-lab/Delphi">Delphi code</a></p>
     <div class="topic-tag-row persona-entry-tags">
       <button class="topic-tag topic-filter" type="button" data-tag="medical-ai">Medical AI</button>
