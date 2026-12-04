@@ -84,7 +84,7 @@ opacity: 0.55;
 
 ### Registered series-pattern styles
 
-As of 2026-11-22, Persona contains the Moonshot Academy reflection and five standalone bilingual research reflections about earlier physical-world work. Each paper has its own card and reading page; the earlier inline block has been replaced. These are unnumbered reflections, not technical Project pages or a required reading sequence. Numbered reading sequences remain governed by `data/persona_series.yaml`. Other registered styles remain available for future use.
+As of 2026-12-04, Persona retains the Moonshot Academy reflection and two standalone bilingual research reflections about field robotics and field sensing. The desalination, heritage restoration, and plant delivery reflections were removed from Persona because they are outside the current focus; their formal paper entries remain in Papers. Their registered styles below are retained for reference, not active article entries. Each remaining reflection has its own card and reading page; the earlier inline block has been replaced. These are unnumbered reflections, not technical Project pages or a required reading sequence. Numbered reading sequences remain governed by `data/persona_series.yaml`. Other registered styles remain available for future use.
 
 | `data-series` | Visible identity | Skin | Pattern |
 | --- | --- | --- | --- |

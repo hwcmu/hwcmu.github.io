@@ -60,12 +60,12 @@ hideMeta: true
 5. **Applications of microbial induced calcium carbonate precipitation in historical architecture restoration - a mini review**  
    **Citation:** Wang, H., & Wang, S. (2025). *Journal of Infrastructure Preservation and Resilience*, 6.  
    **Tags:** Applied Environmental Technology · Materials · Infrastructure  
-   **Links:** [DOI](https://doi.org/10.1186/s43065-025-00125-3) · [Reflection](/persona/restoration-and-compatibility/)
+   **Links:** [DOI](https://doi.org/10.1186/s43065-025-00125-3)
 
 6. **High Aspect Ratio Polymer Nanocarriers for Gene Delivery and Expression in Plants**  
    **Citation:** Zhang, Y., Shin, J., Sun, H., Chang, H.-F., Martinez, M. R., Perkins, L. A., Yan, J., Cao, Y., Wang, H., Giraldo, J. P., Matyjaszewski, K., Sheen, J., Tilton, R. D., Marelli, B., & Lowry, G. V. (2025). *Nano Letters*, 25(2), 681-690.  
    **Tags:** Materials · Environmental Technology · Plant Systems  
-   **Links:** [DOI](https://doi.org/10.1021/acs.nanolett.4c04704) · [Reflection](/persona/plant-delivery-and-system-boundaries/)
+   **Links:** [DOI](https://doi.org/10.1021/acs.nanolett.4c04704)
 
 ### 2024
 
@@ -79,4 +79,4 @@ hideMeta: true
 1. **Impact of polymer molecular weight on the efficiency of temperature swing solvent extraction for desalination of concentrated brines**  
    **Citation:** Lopes, A. R., Wang, H., Dong, J., Han, J., Hatakeyama, E. S., Hoelen, T. P., & Lowry, G. V. (2022). *Desalination*, 543, 116104.  
    **Tags:** Sustainability Analytics · Desalination · Materials  
-   **Links:** [DOI](https://doi.org/10.1016/j.desal.2022.116104) · [Reflection](/persona/desalination-and-what-remains/)
+   **Links:** [DOI](https://doi.org/10.1016/j.desal.2022.116104)
