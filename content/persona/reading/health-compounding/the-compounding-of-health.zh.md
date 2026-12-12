@@ -14,6 +14,9 @@ provenanceStatus: "verified"
 provenanceSources: ["https://www.berkshirehathaway.com/news/dec0126.pdf", "https://www.journals.uchicago.edu/doi/abs/10.1086/259880", "https://www.penguinrandomhouse.com/books/705161/outlive-by-peter-attia-md-with-bill-gifford/", "https://peterattiamd.com/training-for-the-centenarian-decathlon/", "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/617820", "https://www.panmacmillan.com/authors/morgan-housel/the-psychology-of-money/9781804091609"]
 provenanceNote: "Announcement, model attribution, and book concepts checked. Health compounding is the author’s analogy."
 description: "从《超越百岁》与健康资本模型出发，重新思考健康、时间与长期规划。"
+personaAudio:
+  src: "/audio/persona/health-compounding/health-compounding.zh.m4a"
+  duration: "16:15"
 build:
   list: never
   render: always

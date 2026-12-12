@@ -30,6 +30,7 @@ translationKey: "persona"
     <p class="persona-entry-series">Reading Reflection · Outlive</p>
     <h3><a href="/persona/the-compounding-of-health/">The Compounding of Health: Why Everyone Plans for Financial Freedom, Yet Few Plan for Health Freedom</a></h3>
     <p>Health, time, and long-term planning, through Outlive and the health-capital model.</p>
+    <p class="persona-entry-resources">Bilingual essay &amp; audio</p>
     <div class="topic-tag-row persona-entry-tags">
       <button class="topic-tag topic-filter" type="button" data-tag="health">Health</button>
       <button class="topic-tag topic-filter" type="button" data-tag="long-term-planning">Long-Term Planning</button>
