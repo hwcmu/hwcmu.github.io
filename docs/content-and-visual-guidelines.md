@@ -88,6 +88,7 @@ As of 2026-12-04, Persona includes the bilingual Delphi-2M essay with companion 
 
 | `data-series` | Visible identity | Skin | Pattern |
 | --- | --- | --- | --- |
+| `health-compounding` | Reading Reflection · Outlive | `reading` | `health-ledger` |
 | `delphi-2m` | Research Reading · Delphi-2M | `systems` | `timed-tokens` |
 | `palantir` | Palantir | `systems` | `systems-grid` |
 | `ai-education` | AI Education | `learning` | `learning-lines` |

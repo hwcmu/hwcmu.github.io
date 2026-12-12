@@ -10,6 +10,8 @@ translationKey: "persona"
   <h3>Explore by Topics</h3>
   <div class="topic-tag-row" aria-label="Filter persona entries by topic">
     <button class="topic-tag topic-filter active" type="button" data-tag="all">All</button>
+    <button class="topic-tag topic-filter" type="button" data-tag="health">Health</button>
+    <button class="topic-tag topic-filter" type="button" data-tag="long-term-planning">Long-Term Planning</button>
     <button class="topic-tag topic-filter" type="button" data-tag="medical-ai">Medical AI</button>
     <button class="topic-tag topic-filter" type="button" data-tag="disease-trajectories">Disease Trajectories</button>
     <button class="topic-tag topic-filter" type="button" data-tag="reading-notes">Reading Notes</button>
@@ -24,6 +26,16 @@ translationKey: "persona"
 </div>
 
 <div class="persona-list" id="persona-list">
+  <article class="persona-entry topic-entry" data-topic-entry data-date="2026-12-12" data-skin="reading" data-pattern="health-ledger" data-series="health-compounding" data-tags="health long-term-planning reading-notes">
+    <p class="persona-entry-series">Reading Reflection · Outlive</p>
+    <h3><a href="/persona/the-compounding-of-health/">The Compounding of Health: Why Everyone Plans for Financial Freedom, Yet Few Plan for Health Freedom</a></h3>
+    <p>Health, time, and long-term planning, through Outlive and the health-capital model.</p>
+    <div class="topic-tag-row persona-entry-tags">
+      <button class="topic-tag topic-filter" type="button" data-tag="health">Health</button>
+      <button class="topic-tag topic-filter" type="button" data-tag="long-term-planning">Long-Term Planning</button>
+      <button class="topic-tag topic-filter" type="button" data-tag="reading-notes">Reading Notes</button>
+    </div>
+  </article>
   <article class="persona-entry topic-entry" data-topic-entry data-date="2026-12-04" data-skin="systems" data-pattern="timed-tokens" data-series="delphi-2m" data-tags="medical-ai disease-trajectories reading-notes">
     <p class="persona-entry-series">Research Reading · Delphi-2M</p>
     <h3><a href="/persona/delphi-2m-timed-tokens/">When AI Writes the Next Chapter of Our Medical History</a></h3>
